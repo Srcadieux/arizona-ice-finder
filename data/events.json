@@ -1,13 +1,11 @@
 {
-  "updated": "2026-12-01T15:46:01.364272-07:00",
+  "updated": "2026-12-02T14:40:45.846671-07:00",
   "mode": "live-partial",
   "source_summary": {
     "live_auto": [
       "AZ Ice Arcadia",
       "AZ Ice Gilbert",
       "AZ Ice Peoria",
-      "Ice Den Chandler",
-      "Ice Den Scottsdale",
       "Jay Lively Activity Center",
       "Mullett Arena / Mountain America Community Iceplex"
     ],
@@ -23,138 +21,6 @@
   },
   "events": [
     {
-      "id": "icedenchandler-144d62cebb11",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-11-30T12:15:00-07:00",
-      "end": "2026-11-30T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
-      "id": "azicepeoria-1d42242dace9",
-      "title": "Stick Time",
-      "type": "Stick Time",
-      "rink": "AZ Ice Peoria",
-      "start": "2026-12-01T05:30:00-07:00",
-      "end": "2026-12-01T06:30:00-07:00",
-      "age": "All",
-      "url": "https://azicepeoria.com/all-events/hockey-events/",
-      "source": "azicepeoria"
-    },
-    {
-      "id": "azicegilbert-22d9b5141c24",
-      "title": "Stick Time",
-      "type": "Stick Time",
-      "rink": "AZ Ice Gilbert",
-      "start": "2026-12-01T06:30:00-07:00",
-      "end": "2026-12-01T07:30:00-07:00",
-      "age": "All",
-      "url": "https://member.daysmartrecreation.com/#/online/azice/calendar",
-      "source": "azicegilbert"
-    },
-    {
-      "id": "azicepeoria-493edfa23c59",
-      "title": "Stick Time",
-      "type": "Stick Time",
-      "rink": "AZ Ice Peoria",
-      "start": "2026-12-01T06:45:00-07:00",
-      "end": "2026-12-01T07:45:00-07:00",
-      "age": "All",
-      "url": "https://azicepeoria.com/all-events/hockey-events/",
-      "source": "azicepeoria"
-    },
-    {
-      "id": "azicepeoria-20bba5887d7e",
-      "title": "Stick Time",
-      "type": "Stick Time",
-      "rink": "AZ Ice Peoria",
-      "start": "2026-12-01T08:00:00-07:00",
-      "end": "2026-12-01T09:15:00-07:00",
-      "age": "All",
-      "url": "https://azicepeoria.com/all-events/hockey-events/",
-      "source": "azicepeoria"
-    },
-    {
-      "id": "azicegilbert-26b37e587670",
-      "title": "Stick Time",
-      "type": "Stick Time",
-      "rink": "AZ Ice Gilbert",
-      "start": "2026-12-01T08:30:00-07:00",
-      "end": "2026-12-01T09:30:00-07:00",
-      "age": "All",
-      "url": "https://member.daysmartrecreation.com/#/online/azice/calendar",
-      "source": "azicegilbert"
-    },
-    {
-      "id": "azicearcadia-2d0014c161dc",
-      "title": "Stick Time",
-      "type": "Stick Time",
-      "rink": "AZ Ice Arcadia",
-      "start": "2026-12-01T11:15:00-07:00",
-      "end": "2026-12-01T12:45:00-07:00",
-      "age": "All",
-      "url": "https://member.daysmartrecreation.com/#/online/azice/calendar?location=3",
-      "source": "azicearcadia"
-    },
-    {
-      "id": "azicegilbert-78a20bd6dc78",
-      "title": "Adult Pick Up Hockey",
-      "type": "Open Hockey",
-      "rink": "AZ Ice Gilbert",
-      "start": "2026-12-01T12:00:00-07:00",
-      "end": "2026-12-01T13:30:00-07:00",
-      "age": "Adult",
-      "url": "https://member.daysmartrecreation.com/#/online/azice/calendar",
-      "source": "azicegilbert"
-    },
-    {
-      "id": "icedenscottsdale-19da72d604e7",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-01T12:15:00-07:00",
-      "end": "2026-12-01T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenchandler-5b2ddad11302",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-01T12:15:00-07:00",
-      "end": "2026-12-01T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
-      "id": "azicegilbert-4b8e6d9eded8",
-      "title": "Stick Time",
-      "type": "Stick Time",
-      "rink": "AZ Ice Gilbert",
-      "start": "2026-12-01T13:45:00-07:00",
-      "end": "2026-12-01T14:45:00-07:00",
-      "age": "All",
-      "url": "https://member.daysmartrecreation.com/#/online/azice/calendar",
-      "source": "azicegilbert"
-    },
-    {
-      "id": "azicegilbert-6d60f29ca342",
-      "title": "Stick Time",
-      "type": "Stick Time",
-      "rink": "AZ Ice Gilbert",
-      "start": "2026-12-01T14:45:00-07:00",
-      "end": "2026-12-01T15:45:00-07:00",
-      "age": "All",
-      "url": "https://member.daysmartrecreation.com/#/online/azice/calendar",
-      "source": "azicegilbert"
-    },
-    {
       "id": "mullett-346fd9662889",
       "title": "All Ages Hockey Stick Time Register Online",
       "type": "Stick Time",
@@ -166,26 +32,81 @@
       "source": "mullett"
     },
     {
-      "id": "flagstaff-751b50c5dd83",
-      "title": "Adult Stick & Puck",
+      "id": "azicepeoria-f3108187629f",
+      "title": "Stick Time",
       "type": "Stick Time",
-      "rink": "Jay Lively Activity Center",
-      "start": "2026-12-02T09:00:00-07:00",
-      "end": "2026-12-02T10:30:00-07:00",
-      "age": "Adult",
-      "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
-      "source": "flagstaff"
+      "rink": "AZ Ice Peoria",
+      "start": "2026-12-02T05:30:00-07:00",
+      "end": "2026-12-02T06:30:00-07:00",
+      "age": "All",
+      "url": "https://azicepeoria.com/all-events/hockey-events/",
+      "source": "azicepeoria"
     },
     {
-      "id": "icedenscottsdale-34dff49d1c92",
-      "title": "Adult Open Hockey 50+",
+      "id": "azicegilbert-27fe19071b24",
+      "title": "Stick Time",
+      "type": "Stick Time",
+      "rink": "AZ Ice Gilbert",
+      "start": "2026-12-02T06:30:00-07:00",
+      "end": "2026-12-02T07:30:00-07:00",
+      "age": "All",
+      "url": "https://member.daysmartrecreation.com/#/online/azice/calendar",
+      "source": "azicegilbert"
+    },
+    {
+      "id": "azicepeoria-f5ada72307e9",
+      "title": "Stick Time",
+      "type": "Stick Time",
+      "rink": "AZ Ice Peoria",
+      "start": "2026-12-02T06:45:00-07:00",
+      "end": "2026-12-02T07:45:00-07:00",
+      "age": "All",
+      "url": "https://azicepeoria.com/all-events/hockey-events/",
+      "source": "azicepeoria"
+    },
+    {
+      "id": "azicepeoria-d264a4994842",
+      "title": "Stick Time",
+      "type": "Stick Time",
+      "rink": "AZ Ice Peoria",
+      "start": "2026-12-02T08:00:00-07:00",
+      "end": "2026-12-02T09:15:00-07:00",
+      "age": "All",
+      "url": "https://azicepeoria.com/all-events/hockey-events/",
+      "source": "azicepeoria"
+    },
+    {
+      "id": "azicegilbert-499eb7511ab2",
+      "title": "Stick Time",
+      "type": "Stick Time",
+      "rink": "AZ Ice Gilbert",
+      "start": "2026-12-02T08:30:00-07:00",
+      "end": "2026-12-02T09:30:00-07:00",
+      "age": "All",
+      "url": "https://member.daysmartrecreation.com/#/online/azice/calendar",
+      "source": "azicegilbert"
+    },
+    {
+      "id": "azicearcadia-7bb0876dd10e",
+      "title": "Adult Pick Up Hockey",
       "type": "Open Hockey",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-02T11:45:00-07:00",
-      "end": "2026-12-02T13:15:00-07:00",
+      "rink": "AZ Ice Arcadia",
+      "start": "2026-12-02T11:15:00-07:00",
+      "end": "2026-12-02T12:45:00-07:00",
       "age": "Adult",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
+      "url": "https://member.daysmartrecreation.com/#/online/azice/calendar?location=3",
+      "source": "azicearcadia"
+    },
+    {
+      "id": "azicearcadia-1b0b67a7368c",
+      "title": "Stick Time",
+      "type": "Stick Time",
+      "rink": "AZ Ice Arcadia",
+      "start": "2026-12-02T15:15:00-07:00",
+      "end": "2026-12-02T16:15:00-07:00",
+      "age": "All",
+      "url": "https://member.daysmartrecreation.com/#/online/azice/calendar?location=3",
+      "source": "azicearcadia"
     },
     {
       "id": "flagstaff-29f36024977b",
@@ -197,28 +118,6 @@
       "age": "Adult",
       "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
       "source": "flagstaff"
-    },
-    {
-      "id": "icedenscottsdale-64f47ad011ff",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-03T12:15:00-07:00",
-      "end": "2026-12-03T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenchandler-962396448abd",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-03T12:15:00-07:00",
-      "end": "2026-12-03T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
     },
     {
       "id": "flagstaff-33e3af334243",
@@ -243,61 +142,6 @@
       "source": "mullett"
     },
     {
-      "id": "icedenchandler-925f04adc500",
-      "title": "Adult Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-04T14:15:00-07:00",
-      "end": "2026-12-04T15:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
-      "id": "icedenscottsdale-cdaa08b46439",
-      "title": "Adult Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-04T15:00:00-07:00",
-      "end": "2026-12-04T16:30:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenchandler-71353f9b836d",
-      "title": "Adult Women's Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-05T08:25:00-07:00",
-      "end": "2026-12-05T09:40:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
-      "id": "icedenchandler-48bc9e8dfff7",
-      "title": "Adult Women's Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-06T08:25:00-07:00",
-      "end": "2026-12-06T09:40:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
-      "id": "icedenchandler-8106e5fe2efa",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-07T12:15:00-07:00",
-      "end": "2026-12-07T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
       "id": "flagstaff-e95d8648ee23",
       "title": "Adult Open Hockey",
       "type": "Open Hockey",
@@ -307,28 +151,6 @@
       "age": "Adult",
       "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
       "source": "flagstaff"
-    },
-    {
-      "id": "icedenscottsdale-babf1e9fd54f",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-08T12:15:00-07:00",
-      "end": "2026-12-08T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenchandler-4fe1269796b7",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-08T12:15:00-07:00",
-      "end": "2026-12-08T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
     },
     {
       "id": "flagstaff-6955e714847e",
@@ -342,17 +164,6 @@
       "source": "flagstaff"
     },
     {
-      "id": "icedenscottsdale-c2b5553d230f",
-      "title": "Adult Open Hockey 50+",
-      "type": "Open Hockey",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-09T11:45:00-07:00",
-      "end": "2026-12-09T13:15:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
       "id": "flagstaff-0ad77854c925",
       "title": "Adult Open Hockey",
       "type": "Open Hockey",
@@ -362,28 +173,6 @@
       "age": "Adult",
       "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
       "source": "flagstaff"
-    },
-    {
-      "id": "icedenscottsdale-7f50acd292ed",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-10T12:15:00-07:00",
-      "end": "2026-12-10T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenchandler-f6d3053c6c3a",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-10T12:15:00-07:00",
-      "end": "2026-12-10T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
     },
     {
       "id": "flagstaff-52043b3a0875",
@@ -404,74 +193,8 @@
       "start": "2026-12-11T12:30:00-07:00",
       "end": "2026-12-11T14:00:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-07",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-08",
       "source": "mullett"
-    },
-    {
-      "id": "icedenchandler-6f85400dc157",
-      "title": "Adult Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-11T14:15:00-07:00",
-      "end": "2026-12-11T15:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
-      "id": "icedenscottsdale-8e6703738bb3",
-      "title": "Adult Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-11T15:00:00-07:00",
-      "end": "2026-12-11T16:30:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenchandler-93a3ccb3b3ad",
-      "title": "Adult Women's Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-12T08:25:00-07:00",
-      "end": "2026-12-12T09:40:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
-      "id": "icedenchandler-01acd9b6a6dc",
-      "title": "Adult Women's Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-13T08:25:00-07:00",
-      "end": "2026-12-13T09:40:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
-      "id": "icedenchandler-adc32b58517c",
-      "title": "Adult Women's Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-13T11:40:00-07:00",
-      "end": "2026-12-13T13:10:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
-      "id": "icedenchandler-e4fe18d4d9ec",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-14T12:15:00-07:00",
-      "end": "2026-12-14T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
     },
     {
       "id": "flagstaff-54185345c134",
@@ -485,28 +208,6 @@
       "source": "flagstaff"
     },
     {
-      "id": "icedenscottsdale-7aaacb4bec63",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-15T12:15:00-07:00",
-      "end": "2026-12-15T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenchandler-56ff90ea25c8",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-15T12:15:00-07:00",
-      "end": "2026-12-15T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
       "id": "flagstaff-9dd7e9d31170",
       "title": "Adult Stick & Puck",
       "type": "Stick Time",
@@ -518,17 +219,6 @@
       "source": "flagstaff"
     },
     {
-      "id": "icedenscottsdale-604ae9ace0df",
-      "title": "Adult Open Hockey 50+",
-      "type": "Open Hockey",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-16T11:45:00-07:00",
-      "end": "2026-12-16T13:15:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
       "id": "flagstaff-e0737db3ccaf",
       "title": "Adult Open Hockey",
       "type": "Open Hockey",
@@ -538,39 +228,6 @@
       "age": "Adult",
       "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
       "source": "flagstaff"
-    },
-    {
-      "id": "icedenchandler-befefd8ff456",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-17T12:00:00-07:00",
-      "end": "2026-12-17T13:30:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
-      "id": "icedenscottsdale-a84e60470446",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-17T12:15:00-07:00",
-      "end": "2026-12-17T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenchandler-88e38c5e1003",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-17T12:15:00-07:00",
-      "end": "2026-12-17T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
     },
     {
       "id": "flagstaff-f83d1c8fa5d9",
@@ -591,7 +248,7 @@
       "start": "2026-12-18T12:30:00-07:00",
       "end": "2026-12-18T14:00:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-14",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-15",
       "source": "mullett"
     },
     {
@@ -602,30 +259,8 @@
       "start": "2026-12-18T18:30:00-07:00",
       "end": "2026-12-18T19:45:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-14",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-15",
       "source": "mullett"
-    },
-    {
-      "id": "icedenchandler-515767450e90",
-      "title": "Adult Women's Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-19T08:25:00-07:00",
-      "end": "2026-12-19T09:40:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
-      "id": "icedenchandler-42149559b65b",
-      "title": "Adult Women's Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-20T08:25:00-07:00",
-      "end": "2026-12-20T09:40:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
     },
     {
       "id": "mullett-ed3a59e8b66d",
@@ -635,19 +270,8 @@
       "start": "2026-12-21T10:45:00-07:00",
       "end": "2026-12-21T12:15:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-21",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-15",
       "source": "mullett"
-    },
-    {
-      "id": "icedenchandler-07b74ea7d268",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-21T12:15:00-07:00",
-      "end": "2026-12-21T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
     },
     {
       "id": "mullett-640d56f4acb6",
@@ -668,7 +292,7 @@
       "start": "2026-12-21T19:00:00-07:00",
       "end": "2026-12-21T20:30:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-21",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-15",
       "source": "mullett"
     },
     {
@@ -683,17 +307,6 @@
       "source": "flagstaff"
     },
     {
-      "id": "icedenchandler-1dd1d8e19e89",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-22T12:15:00-07:00",
-      "end": "2026-12-22T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
       "id": "mullett-d9153793a229",
       "title": "All Ages Hockey Stick Time",
       "type": "Stick Time",
@@ -701,7 +314,7 @@
       "start": "2026-12-22T15:30:00-07:00",
       "end": "2026-12-22T17:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-21",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-22",
       "source": "mullett"
     },
     {
@@ -714,17 +327,6 @@
       "age": "All",
       "url": "https://mullett.sportified.net/products/25235",
       "source": "mullett"
-    },
-    {
-      "id": "icedenchandler-80b70c97133f",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-22T18:15:00-07:00",
-      "end": "2026-12-22T19:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
     },
     {
       "id": "flagstaff-749b3fe1c064",
@@ -745,19 +347,8 @@
       "start": "2026-12-23T10:45:00-07:00",
       "end": "2026-12-23T12:15:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-21",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-22",
       "source": "mullett"
-    },
-    {
-      "id": "icedenscottsdale-ba1cb8e4bf8e",
-      "title": "Adult Open Hockey 50+",
-      "type": "Open Hockey",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-23T11:45:00-07:00",
-      "end": "2026-12-23T13:15:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
     },
     {
       "id": "mullett-b02cbfdd0718",
@@ -767,19 +358,8 @@
       "start": "2026-12-23T12:30:00-07:00",
       "end": "2026-12-23T14:00:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-21",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-22",
       "source": "mullett"
-    },
-    {
-      "id": "icedenchandler-7d804724fc00",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-23T18:15:00-07:00",
-      "end": "2026-12-23T19:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
     },
     {
       "id": "mullett-cb7979c81628",
@@ -789,7 +369,7 @@
       "start": "2026-12-23T18:30:00-07:00",
       "end": "2026-12-23T19:45:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-21",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-22",
       "source": "mullett"
     },
     {
@@ -804,83 +384,6 @@
       "source": "flagstaff"
     },
     {
-      "id": "icedenchandler-af1a6e311262",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-24T12:15:00-07:00",
-      "end": "2026-12-24T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
-      "id": "icedenchandler-98bdc3c31f03",
-      "title": "Adult Women's Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-26T08:25:00-07:00",
-      "end": "2026-12-26T09:40:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
-      "id": "icedenchandler-3c132462b863",
-      "title": "Adult Women's Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-26T13:30:00-07:00",
-      "end": "2026-12-26T15:00:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
-      "id": "icedenscottsdale-e228ed9fd679",
-      "title": "Mite/Squirt Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-26T14:15:00-07:00",
-      "end": "2026-12-26T15:00:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenscottsdale-e7507fa3b433",
-      "title": "Peewee/Bantam Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-26T15:15:00-07:00",
-      "end": "2026-12-26T16:00:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenscottsdale-33f1692e25d9",
-      "title": "Adult Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-26T16:15:00-07:00",
-      "end": "2026-12-26T17:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenchandler-7e7aafb23c5b",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-26T16:15:00-07:00",
-      "end": "2026-12-26T17:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
       "id": "flagstaff-1a1a2c4ed53c",
       "title": "Adult Open Hockey",
       "type": "Open Hockey",
@@ -892,17 +395,6 @@
       "source": "flagstaff"
     },
     {
-      "id": "icedenchandler-69fea325eeb4",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-26T18:15:00-07:00",
-      "end": "2026-12-26T19:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
       "id": "mullett-e9ff550f4a99",
       "title": "MF Hockey Camp",
       "type": "Clinic",
@@ -910,7 +402,7 @@
       "start": "2026-12-27T09:00:00-07:00",
       "end": "2026-12-27T11:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-21",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-22",
       "source": "mullett"
     },
     {
@@ -921,41 +413,8 @@
       "start": "2026-12-27T13:00:00-07:00",
       "end": "2026-12-27T15:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-21",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-22",
       "source": "mullett"
-    },
-    {
-      "id": "icedenscottsdale-198af9378149",
-      "title": "Mite/Squirt Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-27T14:15:00-07:00",
-      "end": "2026-12-27T15:00:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenchandler-b875b4d3cea5",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-27T14:45:00-07:00",
-      "end": "2026-12-27T16:15:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
-      "id": "icedenscottsdale-5a4f96204127",
-      "title": "Peewee/Bantam Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-27T15:15:00-07:00",
-      "end": "2026-12-27T16:00:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
     },
     {
       "id": "mullett-90dffc8fb31c",
@@ -965,19 +424,8 @@
       "start": "2026-12-27T15:30:00-07:00",
       "end": "2026-12-27T17:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-21",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-22",
       "source": "mullett"
-    },
-    {
-      "id": "icedenscottsdale-d82658b54209",
-      "title": "Mite/Squirt Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-27T16:45:00-07:00",
-      "end": "2026-12-27T17:30:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
     },
     {
       "id": "mullett-036f872686ee",
@@ -987,30 +435,8 @@
       "start": "2026-12-27T17:30:00-07:00",
       "end": "2026-12-27T19:00:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-21",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-22",
       "source": "mullett"
-    },
-    {
-      "id": "icedenscottsdale-0d0caba66acd",
-      "title": "Peewee/Bantam Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-27T17:45:00-07:00",
-      "end": "2026-12-27T18:30:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenchandler-92ea619079e1",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-27T18:15:00-07:00",
-      "end": "2026-12-27T19:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
     },
     {
       "id": "flagstaff-d32582f877da",
@@ -1031,19 +457,8 @@
       "start": "2026-12-28T09:00:00-07:00",
       "end": "2026-12-28T11:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-28",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-22",
       "source": "mullett"
-    },
-    {
-      "id": "icedenchandler-fed0ab55419b",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-28T12:15:00-07:00",
-      "end": "2026-12-28T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
     },
     {
       "id": "mullett-6e6a10486ef2",
@@ -1053,30 +468,8 @@
       "start": "2026-12-28T13:00:00-07:00",
       "end": "2026-12-28T15:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-28",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-22",
       "source": "mullett"
-    },
-    {
-      "id": "icedenscottsdale-f44d5eaf3d3e",
-      "title": "Mite/Squirt Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-28T14:15:00-07:00",
-      "end": "2026-12-28T15:00:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenscottsdale-6d4e53accd5f",
-      "title": "Peewee/Bantam Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-28T15:15:00-07:00",
-      "end": "2026-12-28T16:00:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
     },
     {
       "id": "mullett-cd05a5d32bcf",
@@ -1086,7 +479,7 @@
       "start": "2026-12-28T15:30:00-07:00",
       "end": "2026-12-28T17:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-28",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-22",
       "source": "mullett"
     },
     {
@@ -1108,19 +501,8 @@
       "start": "2026-12-29T09:00:00-07:00",
       "end": "2026-12-29T11:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-28",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-29",
       "source": "mullett"
-    },
-    {
-      "id": "icedenchandler-d8662745e7ba",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-29T11:15:00-07:00",
-      "end": "2026-12-29T12:30:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
     },
     {
       "id": "flagstaff-b77d4dbbe36d",
@@ -1134,17 +516,6 @@
       "source": "flagstaff"
     },
     {
-      "id": "icedenchandler-20b240727400",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-29T12:15:00-07:00",
-      "end": "2026-12-29T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
       "id": "mullett-c7c5b0a5765b",
       "title": "MF Hockey Camp",
       "type": "Clinic",
@@ -1152,41 +523,8 @@
       "start": "2026-12-29T13:00:00-07:00",
       "end": "2026-12-29T15:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-28",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-29",
       "source": "mullett"
-    },
-    {
-      "id": "icedenscottsdale-ea99b3d001d7",
-      "title": "Adult Stick  Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-29T13:45:00-07:00",
-      "end": "2026-12-29T15:15:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenscottsdale-8759c2223398",
-      "title": "Mite/Squirt Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-29T14:15:00-07:00",
-      "end": "2026-12-29T15:00:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenscottsdale-23e99f98e75c",
-      "title": "Peewee/Bantam Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-29T15:15:00-07:00",
-      "end": "2026-12-29T16:00:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
     },
     {
       "id": "mullett-4f5ff352e1ec",
@@ -1196,19 +534,8 @@
       "start": "2026-12-29T15:30:00-07:00",
       "end": "2026-12-29T17:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-28",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-29",
       "source": "mullett"
-    },
-    {
-      "id": "icedenscottsdale-355dcf4bfc58",
-      "title": "Mite/Squirt Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-29T17:00:00-07:00",
-      "end": "2026-12-29T17:45:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
     },
     {
       "id": "mullett-95a022565c5b",
@@ -1222,28 +549,6 @@
       "source": "mullett"
     },
     {
-      "id": "icedenscottsdale-d22c268365ac",
-      "title": "Peewee/Bantam Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-29T18:00:00-07:00",
-      "end": "2026-12-29T18:45:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenchandler-43c75f56aad9",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-29T18:15:00-07:00",
-      "end": "2026-12-29T19:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
       "id": "mullett-623eb1d9560b",
       "title": "Hustle & Flow Adult Skating & Hockey Skills",
       "type": "Clinic",
@@ -1251,7 +556,7 @@
       "start": "2026-12-29T18:30:00-07:00",
       "end": "2026-12-29T20:00:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-28",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-29",
       "source": "mullett"
     },
     {
@@ -1273,30 +578,8 @@
       "start": "2026-12-30T13:30:00-07:00",
       "end": "2026-12-30T15:00:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-28",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-29",
       "source": "mullett"
-    },
-    {
-      "id": "icedenscottsdale-91d18d912670",
-      "title": "Mite/Squirt Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-30T14:15:00-07:00",
-      "end": "2026-12-30T15:00:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenscottsdale-02dbbed4c83c",
-      "title": "Peewee/Bantam Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-30T15:15:00-07:00",
-      "end": "2026-12-30T16:00:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
     },
     {
       "id": "mullett-b9a068aaa6a5",
@@ -1306,19 +589,8 @@
       "start": "2026-12-30T15:30:00-07:00",
       "end": "2026-12-30T17:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-28",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-29",
       "source": "mullett"
-    },
-    {
-      "id": "icedenchandler-b4258c3260a1",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-30T18:15:00-07:00",
-      "end": "2026-12-30T19:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
     },
     {
       "id": "mullett-25fe887f7405",
@@ -1328,63 +600,8 @@
       "start": "2026-12-30T18:30:00-07:00",
       "end": "2026-12-30T19:45:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-28",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-29",
       "source": "mullett"
-    },
-    {
-      "id": "icedenchandler-11e7d6b9fea9",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-30T19:00:00-07:00",
-      "end": "2026-12-30T20:30:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
-      "id": "icedenscottsdale-32a7cc3e5d88",
-      "title": "Mite/Squirt Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-31T09:15:00-07:00",
-      "end": "2026-12-31T10:00:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenscottsdale-09dbbca14d21",
-      "title": "Peewee/Bantam Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-31T10:15:00-07:00",
-      "end": "2026-12-31T11:00:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenscottsdale-eacfa1214b5d",
-      "title": "Adult Stick  Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-31T11:15:00-07:00",
-      "end": "2026-12-31T12:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenchandler-73f1169f2977",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-31T11:45:00-07:00",
-      "end": "2026-12-31T13:15:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
     },
     {
       "id": "flagstaff-a9b6d173843f",
@@ -1398,17 +615,6 @@
       "source": "flagstaff"
     },
     {
-      "id": "icedenchandler-6a3162381362",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-31T12:15:00-07:00",
-      "end": "2026-12-31T13:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
       "id": "mullett-0db66af364f7",
       "title": "Adult Open Hockey",
       "type": "Open Hockey",
@@ -1416,41 +622,8 @@
       "start": "2026-12-31T13:30:00-07:00",
       "end": "2026-12-31T15:00:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-28",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-29",
       "source": "mullett"
-    },
-    {
-      "id": "icedenscottsdale-4f084cdca03f",
-      "title": "Adult Stick  Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-31T13:45:00-07:00",
-      "end": "2026-12-31T15:15:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenscottsdale-9d6f3497aadb",
-      "title": "Mite/Squirt Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-31T14:15:00-07:00",
-      "end": "2026-12-31T15:00:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenscottsdale-220c6028bd49",
-      "title": "Peewee/Bantam Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-31T15:15:00-07:00",
-      "end": "2026-12-31T16:00:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
     },
     {
       "id": "mullett-7d0aec821004",
@@ -1460,7 +633,7 @@
       "start": "2026-12-31T15:30:00-07:00",
       "end": "2026-12-31T17:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-28",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-29",
       "source": "mullett"
     },
     {
@@ -1473,83 +646,6 @@
       "age": "Adult",
       "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
       "source": "flagstaff"
-    },
-    {
-      "id": "icedenscottsdale-bee6f2abef64",
-      "title": "Mite/Squirt Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2027-01-01T14:15:00-07:00",
-      "end": "2027-01-01T15:00:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenscottsdale-04debdc8f25d",
-      "title": "Peewee/Bantam Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2027-01-01T15:15:00-07:00",
-      "end": "2027-01-01T16:00:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenscottsdale-221150eafb4c",
-      "title": "Mite/Squirt Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2027-01-02T14:15:00-07:00",
-      "end": "2027-01-02T15:00:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenscottsdale-4efa77aa8617",
-      "title": "Peewee/Bantam Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2027-01-02T15:15:00-07:00",
-      "end": "2027-01-02T16:00:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenscottsdale-80846614989d",
-      "title": "Mite/Squirt Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2027-01-02T16:00:00-07:00",
-      "end": "2027-01-02T16:45:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenscottsdale-f614fd2e2c7f",
-      "title": "Peewee/Bantam Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2027-01-02T16:30:00-07:00",
-      "end": "2027-01-02T17:15:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "icedenscottsdale-005e2da87bd6",
-      "title": "Peewee/Bantam Youth Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Scottsdale",
-      "start": "2027-01-02T17:00:00-07:00",
-      "end": "2027-01-02T17:45:00-07:00",
-      "age": "Youth",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
     }
   ]
 }
