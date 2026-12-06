@@ -1,11 +1,12 @@
 {
-  "updated": "2026-12-06T06:37:57.644524-07:00",
+  "updated": "2026-12-06T15:48:49.474431-07:00",
   "mode": "live-partial",
   "source_summary": {
     "live_auto": [
       "AZ Ice Arcadia",
       "AZ Ice Gilbert",
       "AZ Ice Peoria",
+      "Coyotes Community Ice Center",
       "Ice Den Chandler",
       "Ice Den Scottsdale",
       "Jay Lively Activity Center",
@@ -98,6 +99,17 @@
       "age": "Adult",
       "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
       "source": "icedenchandler"
+    },
+    {
+      "id": "ccic-250d2585c44e",
+      "title": "Power Skating",
+      "type": "Clinic",
+      "rink": "Coyotes Community Ice Center",
+      "start": "2026-12-07T16:10:00-07:00",
+      "end": "2026-12-07T17:10:00-07:00",
+      "age": "All",
+      "url": "https://www.coyotescommunityicecenter.com/page/show/8483422-power-skating",
+      "source": "ccic"
     },
     {
       "id": "flagstaff-e95d8648ee23",
@@ -276,6 +288,17 @@
       "source": "icedenchandler"
     },
     {
+      "id": "ccic-6e39911c5101",
+      "title": "Power Skating",
+      "type": "Clinic",
+      "rink": "Coyotes Community Ice Center",
+      "start": "2026-12-14T16:10:00-07:00",
+      "end": "2026-12-14T17:10:00-07:00",
+      "age": "All",
+      "url": "https://www.coyotescommunityicecenter.com/page/show/8483422-power-skating",
+      "source": "ccic"
+    },
+    {
       "id": "flagstaff-54185345c134",
       "title": "Adult Open Hockey",
       "type": "Open Hockey",
@@ -450,6 +473,17 @@
       "age": "Adult",
       "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
       "source": "icedenchandler"
+    },
+    {
+      "id": "ccic-3b2c41773063",
+      "title": "Power Skating",
+      "type": "Clinic",
+      "rink": "Coyotes Community Ice Center",
+      "start": "2026-12-21T16:10:00-07:00",
+      "end": "2026-12-21T17:10:00-07:00",
+      "age": "All",
+      "url": "https://www.coyotescommunityicecenter.com/page/show/8483422-power-skating",
+      "source": "ccic"
     },
     {
       "id": "mullett-640d56f4acb6",
