@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T01:27:29.047823-07:00",
+  "updated": "2026-12-07T19:13:47.086465-07:00",
   "mode": "live-partial",
   "source_summary": {
     "live_auto": [
@@ -132,17 +132,6 @@
       "age": "Adult",
       "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
       "source": "icedenchandler"
-    },
-    {
-      "id": "ccic-250d2585c44e",
-      "title": "Power Skating",
-      "type": "Clinic",
-      "rink": "Coyotes Community Ice Center",
-      "start": "2026-12-07T16:10:00-07:00",
-      "end": "2026-12-07T17:10:00-07:00",
-      "age": "All",
-      "url": "https://www.coyotescommunityicecenter.com/page/show/8483422-power-skating",
-      "source": "ccic"
     },
     {
       "id": "flagstaff-e95d8648ee23",
@@ -484,17 +473,6 @@
       "age": "Adult",
       "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
       "source": "icedenchandler"
-    },
-    {
-      "id": "mullett-ed3a59e8b66d",
-      "title": "All Ages Hockey Stick Time",
-      "type": "Stick Time",
-      "rink": "Mullett Arena / Mountain America Community Iceplex",
-      "start": "2026-12-21T10:45:00-07:00",
-      "end": "2026-12-21T12:15:00-07:00",
-      "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-20",
-      "source": "mullett"
     },
     {
       "id": "icedenchandler-07b74ea7d268",
