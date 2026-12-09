@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:37:30.938064-07:00",
+  "updated": "2026-12-08T18:54:38.813269-07:00",
   "mode": "live-partial",
   "source_summary": {
     "live_auto": [
@@ -110,17 +110,6 @@
       "age": "Adult",
       "url": "https://member.daysmartrecreation.com/#/online/azice/calendar",
       "source": "azicegilbert"
-    },
-    {
-      "id": "flagstaff-e95d8648ee23",
-      "title": "Adult Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Jay Lively Activity Center",
-      "start": "2026-12-08T12:00:00-07:00",
-      "end": "2026-12-08T14:00:00-07:00",
-      "age": "Adult",
-      "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
-      "source": "flagstaff"
     },
     {
       "id": "icedenscottsdale-babf1e9fd54f",
@@ -1322,12 +1311,12 @@
       "source": "flagstaff"
     },
     {
-      "id": "mullett-bb04b352ee94",
+      "id": "mullett-4863a8d19c91",
       "title": "Adult Open Hockey",
       "type": "Open Hockey",
       "rink": "Mullett Arena / Mountain America Community Iceplex",
-      "start": "2027-01-01T11:00:00-07:00",
-      "end": "2027-01-01T12:30:00-07:00",
+      "start": "2027-01-01T11:15:00-07:00",
+      "end": "2027-01-01T12:45:00-07:00",
       "age": "Adult",
       "url": "https://mullett.sportified.net/schedule?date=2026-12-28",
       "source": "mullett"
