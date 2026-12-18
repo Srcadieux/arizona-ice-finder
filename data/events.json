@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:04:46.458260-07:00",
+  "updated": "2026-12-18T13:35:40.914758-07:00",
   "mode": "live-partial",
   "source_summary": {
     "live_auto": [
@@ -99,17 +99,6 @@
       "age": "All",
       "url": "https://azicepeoria.com/all-events/hockey-events/",
       "source": "azicepeoria"
-    },
-    {
-      "id": "flagstaff-f83d1c8fa5d9",
-      "title": "Adult Stick & Puck",
-      "type": "Stick Time",
-      "rink": "Jay Lively Activity Center",
-      "start": "2026-12-18T09:00:00-07:00",
-      "end": "2026-12-18T10:30:00-07:00",
-      "age": "Adult",
-      "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
-      "source": "flagstaff"
     },
     {
       "id": "azicearcadia-584d10391652",
