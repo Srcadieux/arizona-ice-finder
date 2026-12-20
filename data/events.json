@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:08:38.896245-07:00",
+  "updated": "2026-12-19T22:14:37.297572-07:00",
   "mode": "live-partial",
   "source_summary": {
     "live_auto": [
@@ -8,7 +8,6 @@
       "Coyotes Community Ice Center",
       "Ice Den Chandler",
       "Ice Den Scottsdale",
-      "Jay Lively Activity Center",
       "Mullett Arena / Mountain America Community Iceplex"
     ],
     "auto_attempt": [],
@@ -144,17 +143,6 @@
       "source": "mullett"
     },
     {
-      "id": "flagstaff-6c1094ec4ecf",
-      "title": "Adult Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Jay Lively Activity Center",
-      "start": "2026-12-22T12:00:00-07:00",
-      "end": "2026-12-22T14:00:00-07:00",
-      "age": "Adult",
-      "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
-      "source": "flagstaff"
-    },
-    {
       "id": "icedenchandler-1dd1d8e19e89",
       "title": "Adult Stick Time",
       "type": "Stick Time",
@@ -197,17 +185,6 @@
       "age": "Adult",
       "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
       "source": "icedenchandler"
-    },
-    {
-      "id": "flagstaff-749b3fe1c064",
-      "title": "Adult Stick & Puck",
-      "type": "Stick Time",
-      "rink": "Jay Lively Activity Center",
-      "start": "2026-12-23T09:00:00-07:00",
-      "end": "2026-12-23T10:30:00-07:00",
-      "age": "Adult",
-      "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
-      "source": "flagstaff"
     },
     {
       "id": "mullett-efa0b7ba86a7",
@@ -263,17 +240,6 @@
       "age": "Adult",
       "url": "https://mullett.sportified.net/products/26077",
       "source": "mullett"
-    },
-    {
-      "id": "flagstaff-584d2946a62c",
-      "title": "Adult Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Jay Lively Activity Center",
-      "start": "2026-12-24T12:00:00-07:00",
-      "end": "2026-12-24T14:00:00-07:00",
-      "age": "Adult",
-      "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
-      "source": "flagstaff"
     },
     {
       "id": "icedenchandler-af1a6e311262",
@@ -351,17 +317,6 @@
       "age": "Adult",
       "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
       "source": "icedenchandler"
-    },
-    {
-      "id": "flagstaff-1a1a2c4ed53c",
-      "title": "Adult Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Jay Lively Activity Center",
-      "start": "2026-12-26T17:30:00-07:00",
-      "end": "2026-12-26T19:30:00-07:00",
-      "age": "Adult",
-      "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
-      "source": "flagstaff"
     },
     {
       "id": "icedenchandler-69fea325eeb4",
@@ -485,17 +440,6 @@
       "source": "icedenchandler"
     },
     {
-      "id": "flagstaff-d32582f877da",
-      "title": "Adult Stick & Puck",
-      "type": "Stick Time",
-      "rink": "Jay Lively Activity Center",
-      "start": "2026-12-28T09:00:00-07:00",
-      "end": "2026-12-28T10:30:00-07:00",
-      "age": "Adult",
-      "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
-      "source": "flagstaff"
-    },
-    {
       "id": "mullett-5080e8b3b521",
       "title": "MF Hockey Camp",
       "type": "Clinic",
@@ -593,17 +537,6 @@
       "age": "Adult",
       "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
       "source": "icedenchandler"
-    },
-    {
-      "id": "flagstaff-b77d4dbbe36d",
-      "title": "Adult Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Jay Lively Activity Center",
-      "start": "2026-12-29T12:00:00-07:00",
-      "end": "2026-12-29T14:00:00-07:00",
-      "age": "Adult",
-      "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
-      "source": "flagstaff"
     },
     {
       "id": "icedenchandler-20b240727400",
@@ -727,17 +660,6 @@
       "source": "mullett"
     },
     {
-      "id": "flagstaff-1d39cf8f9155",
-      "title": "Adult Stick & Puck",
-      "type": "Stick Time",
-      "rink": "Jay Lively Activity Center",
-      "start": "2026-12-30T09:00:00-07:00",
-      "end": "2026-12-30T10:30:00-07:00",
-      "age": "Adult",
-      "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
-      "source": "flagstaff"
-    },
-    {
       "id": "mullett-292d7434a88f",
       "title": "Adult Open Hockey",
       "type": "Open Hockey",
@@ -859,17 +781,6 @@
       "source": "icedenchandler"
     },
     {
-      "id": "flagstaff-a9b6d173843f",
-      "title": "Adult Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Jay Lively Activity Center",
-      "start": "2026-12-31T12:00:00-07:00",
-      "end": "2026-12-31T14:00:00-07:00",
-      "age": "Adult",
-      "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
-      "source": "flagstaff"
-    },
-    {
       "id": "icedenchandler-6a3162381362",
       "title": "Adult Stick Time",
       "type": "Stick Time",
@@ -934,17 +845,6 @@
       "age": "All",
       "url": "https://mullett.sportified.net/schedule?date=2026-12-25",
       "source": "mullett"
-    },
-    {
-      "id": "flagstaff-0177802627e5",
-      "title": "Adult Stick & Puck",
-      "type": "Stick Time",
-      "rink": "Jay Lively Activity Center",
-      "start": "2027-01-01T09:00:00-07:00",
-      "end": "2027-01-01T10:30:00-07:00",
-      "age": "Adult",
-      "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
-      "source": "flagstaff"
     },
     {
       "id": "mullett-4863a8d19c91",
