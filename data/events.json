@@ -1,8 +1,9 @@
 {
-  "updated": "2026-12-20T22:50:26.692094-07:00",
+  "updated": "2026-12-21T10:57:52.018686-07:00",
   "mode": "live-partial",
   "source_summary": {
     "live_auto": [
+      "AZ Ice Arcadia",
       "AZ Ice Peoria",
       "Coyotes Community Ice Center",
       "Ice Den Chandler",
@@ -22,28 +23,6 @@
   },
   "events": [
     {
-      "id": "icedenchandler-515767450e90",
-      "title": "Adult Women's Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-19T08:25:00-07:00",
-      "end": "2026-12-19T09:40:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
-      "id": "azicepeoria-a2ba0651b618",
-      "title": "Stick Time",
-      "type": "Stick Time",
-      "rink": "AZ Ice Peoria",
-      "start": "2026-12-20T06:30:00-07:00",
-      "end": "2026-12-20T07:45:00-07:00",
-      "age": "All",
-      "url": "https://azicepeoria.com/all-events/hockey-events/",
-      "source": "azicepeoria"
-    },
-    {
       "id": "icedenchandler-42149559b65b",
       "title": "Adult Women's Open Hockey",
       "type": "Open Hockey",
@@ -55,6 +34,50 @@
       "source": "icedenchandler"
     },
     {
+      "id": "azicepeoria-c71172c14326",
+      "title": "Stick Time",
+      "type": "Stick Time",
+      "rink": "AZ Ice Peoria",
+      "start": "2026-12-21T05:30:00-07:00",
+      "end": "2026-12-21T06:30:00-07:00",
+      "age": "All",
+      "url": "https://azicepeoria.com/all-events/hockey-events/",
+      "source": "azicepeoria"
+    },
+    {
+      "id": "azicepeoria-a8d71d0aa0a3",
+      "title": "Stick Time",
+      "type": "Stick Time",
+      "rink": "AZ Ice Peoria",
+      "start": "2026-12-21T06:45:00-07:00",
+      "end": "2026-12-21T07:45:00-07:00",
+      "age": "All",
+      "url": "https://azicepeoria.com/all-events/hockey-events/",
+      "source": "azicepeoria"
+    },
+    {
+      "id": "azicearcadia-9744b3faace0",
+      "title": "Stick Time",
+      "type": "Stick Time",
+      "rink": "AZ Ice Arcadia",
+      "start": "2026-12-21T07:30:00-07:00",
+      "end": "2026-12-21T08:45:00-07:00",
+      "age": "All",
+      "url": "https://member.daysmartrecreation.com/#/online/azice/calendar?location=3",
+      "source": "azicearcadia"
+    },
+    {
+      "id": "azicepeoria-cd3f51ef7ced",
+      "title": "Stick Time",
+      "type": "Stick Time",
+      "rink": "AZ Ice Peoria",
+      "start": "2026-12-21T08:00:00-07:00",
+      "end": "2026-12-21T09:15:00-07:00",
+      "age": "All",
+      "url": "https://azicepeoria.com/all-events/hockey-events/",
+      "source": "azicepeoria"
+    },
+    {
       "id": "icedenchandler-07b74ea7d268",
       "title": "Adult Stick Time",
       "type": "Stick Time",
@@ -64,6 +87,17 @@
       "age": "Adult",
       "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
       "source": "icedenchandler"
+    },
+    {
+      "id": "azicearcadia-79f1c430bfa9",
+      "title": "Adult Pick Up Hockey",
+      "type": "Open Hockey",
+      "rink": "AZ Ice Arcadia",
+      "start": "2026-12-21T13:30:00-07:00",
+      "end": "2026-12-21T15:00:00-07:00",
+      "age": "Adult",
+      "url": "https://member.daysmartrecreation.com/#/online/azice/calendar?location=3",
+      "source": "azicearcadia"
     },
     {
       "id": "ccic-3b2c41773063",
@@ -95,7 +129,7 @@
       "start": "2026-12-21T19:00:00-07:00",
       "end": "2026-12-21T20:30:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-19",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-20",
       "source": "mullett"
     },
     {
@@ -337,7 +371,7 @@
       "start": "2026-12-27T09:00:00-07:00",
       "end": "2026-12-27T11:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-26",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-27",
       "source": "mullett"
     },
     {
@@ -348,7 +382,7 @@
       "start": "2026-12-27T13:00:00-07:00",
       "end": "2026-12-27T15:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-26",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-27",
       "source": "mullett"
     },
     {
@@ -414,7 +448,7 @@
       "start": "2026-12-27T17:30:00-07:00",
       "end": "2026-12-27T19:00:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-26",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-27",
       "source": "mullett"
     },
     {
@@ -458,7 +492,7 @@
       "start": "2026-12-28T09:00:00-07:00",
       "end": "2026-12-28T11:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-26",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-27",
       "source": "mullett"
     },
     {
@@ -480,7 +514,7 @@
       "start": "2026-12-28T13:00:00-07:00",
       "end": "2026-12-28T15:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-26",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-27",
       "source": "mullett"
     },
     {
@@ -513,7 +547,7 @@
       "start": "2026-12-28T15:30:00-07:00",
       "end": "2026-12-28T17:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-26",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-27",
       "source": "mullett"
     },
     {
@@ -535,7 +569,7 @@
       "start": "2026-12-29T09:00:00-07:00",
       "end": "2026-12-29T11:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-26",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-27",
       "source": "mullett"
     },
     {
@@ -579,7 +613,7 @@
       "start": "2026-12-29T13:00:00-07:00",
       "end": "2026-12-29T15:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-26",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-27",
       "source": "mullett"
     },
     {
@@ -623,7 +657,7 @@
       "start": "2026-12-29T15:30:00-07:00",
       "end": "2026-12-29T17:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-26",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-27",
       "source": "mullett"
     },
     {
@@ -678,7 +712,7 @@
       "start": "2026-12-29T18:30:00-07:00",
       "end": "2026-12-29T20:00:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-26",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-27",
       "source": "mullett"
     },
     {
@@ -700,7 +734,7 @@
       "start": "2026-12-30T13:30:00-07:00",
       "end": "2026-12-30T15:00:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-26",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-27",
       "source": "mullett"
     },
     {
@@ -733,7 +767,7 @@
       "start": "2026-12-30T15:30:00-07:00",
       "end": "2026-12-30T17:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-26",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-27",
       "source": "mullett"
     },
     {
@@ -755,7 +789,7 @@
       "start": "2026-12-30T18:30:00-07:00",
       "end": "2026-12-30T19:45:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-26",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-27",
       "source": "mullett"
     },
     {
@@ -843,7 +877,7 @@
       "start": "2026-12-31T13:30:00-07:00",
       "end": "2026-12-31T15:00:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-26",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-27",
       "source": "mullett"
     },
     {
@@ -887,7 +921,7 @@
       "start": "2026-12-31T15:30:00-07:00",
       "end": "2026-12-31T17:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-26",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-27",
       "source": "mullett"
     },
     {
@@ -909,7 +943,7 @@
       "start": "2027-01-01T11:15:00-07:00",
       "end": "2027-01-01T12:45:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-26",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-27",
       "source": "mullett"
     },
     {
@@ -997,7 +1031,7 @@
       "start": "2027-01-08T12:30:00-07:00",
       "end": "2027-01-08T14:00:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2027-01-02",
+      "url": "https://mullett.sportified.net/schedule?date=2027-01-03",
       "source": "mullett"
     },
     {
@@ -1063,7 +1097,7 @@
       "start": "2027-01-22T12:00:00-07:00",
       "end": "2027-01-22T13:30:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2027-01-16",
+      "url": "https://mullett.sportified.net/schedule?date=2027-01-17",
       "source": "mullett"
     }
   ]
