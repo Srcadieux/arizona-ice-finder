@@ -1,11 +1,10 @@
 {
-  "updated": "2026-12-21T10:57:52.018686-07:00",
+  "updated": "2026-12-21T19:11:50.679122-07:00",
   "mode": "live-partial",
   "source_summary": {
     "live_auto": [
       "AZ Ice Arcadia",
       "AZ Ice Peoria",
-      "Coyotes Community Ice Center",
       "Ice Den Chandler",
       "Ice Den Scottsdale",
       "Jay Lively Activity Center",
@@ -98,17 +97,6 @@
       "age": "Adult",
       "url": "https://member.daysmartrecreation.com/#/online/azice/calendar?location=3",
       "source": "azicearcadia"
-    },
-    {
-      "id": "ccic-3b2c41773063",
-      "title": "Power Skating",
-      "type": "Clinic",
-      "rink": "Coyotes Community Ice Center",
-      "start": "2026-12-21T16:10:00-07:00",
-      "end": "2026-12-21T17:10:00-07:00",
-      "age": "All",
-      "url": "https://www.coyotescommunityicecenter.com/page/show/8483422-power-skating",
-      "source": "ccic"
     },
     {
       "id": "mullett-640d56f4acb6",
