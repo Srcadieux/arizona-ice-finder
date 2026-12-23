@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:26:08.634121-07:00",
+  "updated": "2026-12-22T17:32:09.004705-07:00",
   "mode": "live-partial",
   "source_summary": {
     "live_auto": [
@@ -122,17 +122,6 @@
       "source": "azicegilbert"
     },
     {
-      "id": "flagstaff-6c1094ec4ecf",
-      "title": "Adult Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Jay Lively Activity Center",
-      "start": "2026-12-22T12:00:00-07:00",
-      "end": "2026-12-22T14:00:00-07:00",
-      "age": "Adult",
-      "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
-      "source": "flagstaff"
-    },
-    {
       "id": "icedenchandler-1dd1d8e19e89",
       "title": "Adult Stick Time",
       "type": "Stick Time",
@@ -186,6 +175,17 @@
       "age": "Adult",
       "url": "https://member.daysmartrecreation.com/#/online/azice/calendar?location=3",
       "source": "azicearcadia"
+    },
+    {
+      "id": "azicegilbert-940ba2b50a4d",
+      "title": "Stick Time",
+      "type": "Stick Time",
+      "rink": "AZ Ice Gilbert",
+      "start": "2026-12-22T20:15:00-07:00",
+      "end": "2026-12-22T21:45:00-07:00",
+      "age": "All",
+      "url": "https://member.daysmartrecreation.com/#/online/azice/calendar",
+      "source": "azicegilbert"
     },
     {
       "id": "flagstaff-749b3fe1c064",
@@ -650,14 +650,14 @@
       "source": "icedenscottsdale"
     },
     {
-      "id": "mullett-4f5ff352e1ec",
-      "title": "All Ages Hockey Stick Time",
+      "id": "mullett-035bcf3daa15",
+      "title": "All Ages Hockey Stick Time Register Online",
       "type": "Stick Time",
       "rink": "Mullett Arena / Mountain America Community Iceplex",
       "start": "2026-12-29T15:30:00-07:00",
       "end": "2026-12-29T17:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-28",
+      "url": "https://mullett.sportified.net/products/26437",
       "source": "mullett"
     },
     {
@@ -760,14 +760,14 @@
       "source": "icedenscottsdale"
     },
     {
-      "id": "mullett-b9a068aaa6a5",
-      "title": "All Ages Hockey Stick Time",
+      "id": "mullett-65154d31dcd6",
+      "title": "All Ages Hockey Stick Time Register Online",
       "type": "Stick Time",
       "rink": "Mullett Arena / Mountain America Community Iceplex",
       "start": "2026-12-30T15:30:00-07:00",
       "end": "2026-12-30T17:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-28",
+      "url": "https://mullett.sportified.net/products/26438",
       "source": "mullett"
     },
     {
@@ -914,14 +914,14 @@
       "source": "icedenscottsdale"
     },
     {
-      "id": "mullett-7d0aec821004",
-      "title": "All Ages Hockey Stick Time",
+      "id": "mullett-fc8dfb4968bf",
+      "title": "All Ages Hockey Stick Time Register Online",
       "type": "Stick Time",
       "rink": "Mullett Arena / Mountain America Community Iceplex",
       "start": "2026-12-31T15:30:00-07:00",
       "end": "2026-12-31T17:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-28",
+      "url": "https://mullett.sportified.net/products/26439",
       "source": "mullett"
     },
     {
