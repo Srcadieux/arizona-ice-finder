@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:20:14.026106-07:00",
+  "updated": "2026-12-25T04:37:10.310050-07:00",
   "mode": "live-partial",
   "source_summary": {
     "live_auto": [
@@ -22,138 +22,6 @@
   },
   "events": [
     {
-      "id": "mullett-efa0b7ba86a7",
-      "title": "All Ages Hockey Stick Time Register Online",
-      "type": "Stick Time",
-      "rink": "Mullett Arena / Mountain America Community Iceplex",
-      "start": "2026-12-23T10:45:00-07:00",
-      "end": "2026-12-23T12:15:00-07:00",
-      "age": "All",
-      "url": "https://mullett.sportified.net/products/26174",
-      "source": "mullett"
-    },
-    {
-      "id": "icedenscottsdale-ba1cb8e4bf8e",
-      "title": "Adult Open Hockey 50+",
-      "type": "Open Hockey",
-      "rink": "Ice Den Scottsdale",
-      "start": "2026-12-23T11:45:00-07:00",
-      "end": "2026-12-23T13:15:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
-      "source": "icedenscottsdale"
-    },
-    {
-      "id": "mullett-e30dd6a8bc0d",
-      "title": "Adult Open Hockey Register Online",
-      "type": "Open Hockey",
-      "rink": "Mullett Arena / Mountain America Community Iceplex",
-      "start": "2026-12-23T12:30:00-07:00",
-      "end": "2026-12-23T14:00:00-07:00",
-      "age": "Adult",
-      "url": "https://mullett.sportified.net/products/26239",
-      "source": "mullett"
-    },
-    {
-      "id": "icedenchandler-7d804724fc00",
-      "title": "Adult Stick Time",
-      "type": "Stick Time",
-      "rink": "Ice Den Chandler",
-      "start": "2026-12-23T18:15:00-07:00",
-      "end": "2026-12-23T19:45:00-07:00",
-      "age": "Adult",
-      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
-      "source": "icedenchandler"
-    },
-    {
-      "id": "mullett-8410345bf8b6",
-      "title": "Flow Hockey Game [Mullett] Register Online",
-      "type": "Flow Hockey",
-      "rink": "Mullett Arena / Mountain America Community Iceplex",
-      "start": "2026-12-23T18:30:00-07:00",
-      "end": "2026-12-23T19:45:00-07:00",
-      "age": "Adult",
-      "url": "https://mullett.sportified.net/products/26077",
-      "source": "mullett"
-    },
-    {
-      "id": "azicepeoria-63e0a6b5c05d",
-      "title": "Stick Time",
-      "type": "Stick Time",
-      "rink": "AZ Ice Peoria",
-      "start": "2026-12-24T05:30:00-07:00",
-      "end": "2026-12-24T06:30:00-07:00",
-      "age": "All",
-      "url": "https://azicepeoria.com/all-events/hockey-events/",
-      "source": "azicepeoria"
-    },
-    {
-      "id": "azicegilbert-e45b41b74c9d",
-      "title": "Stick Time",
-      "type": "Stick Time",
-      "rink": "AZ Ice Gilbert",
-      "start": "2026-12-24T06:30:00-07:00",
-      "end": "2026-12-24T07:30:00-07:00",
-      "age": "All",
-      "url": "https://member.daysmartrecreation.com/#/online/azice/calendar",
-      "source": "azicegilbert"
-    },
-    {
-      "id": "azicepeoria-69100acc55a4",
-      "title": "Stick Time",
-      "type": "Stick Time",
-      "rink": "AZ Ice Peoria",
-      "start": "2026-12-24T06:45:00-07:00",
-      "end": "2026-12-24T07:45:00-07:00",
-      "age": "All",
-      "url": "https://azicepeoria.com/all-events/hockey-events/",
-      "source": "azicepeoria"
-    },
-    {
-      "id": "azicepeoria-c8134ecc4aec",
-      "title": "Stick Time",
-      "type": "Stick Time",
-      "rink": "AZ Ice Peoria",
-      "start": "2026-12-24T08:00:00-07:00",
-      "end": "2026-12-24T09:15:00-07:00",
-      "age": "All",
-      "url": "https://azicepeoria.com/all-events/hockey-events/",
-      "source": "azicepeoria"
-    },
-    {
-      "id": "azicegilbert-f3bb231dfa1f",
-      "title": "Stick Time",
-      "type": "Stick Time",
-      "rink": "AZ Ice Gilbert",
-      "start": "2026-12-24T08:30:00-07:00",
-      "end": "2026-12-24T09:30:00-07:00",
-      "age": "All",
-      "url": "https://member.daysmartrecreation.com/#/online/azice/calendar",
-      "source": "azicegilbert"
-    },
-    {
-      "id": "azicepeoria-6e0fe07c478f",
-      "title": "Stick Time",
-      "type": "Stick Time",
-      "rink": "AZ Ice Peoria",
-      "start": "2026-12-24T11:45:00-07:00",
-      "end": "2026-12-24T12:45:00-07:00",
-      "age": "All",
-      "url": "https://azicepeoria.com/all-events/hockey-events/",
-      "source": "azicepeoria"
-    },
-    {
-      "id": "azicegilbert-e876f6a616ee",
-      "title": "Adult Pick Up Hockey",
-      "type": "Open Hockey",
-      "rink": "AZ Ice Gilbert",
-      "start": "2026-12-24T12:00:00-07:00",
-      "end": "2026-12-24T13:30:00-07:00",
-      "age": "Adult",
-      "url": "https://member.daysmartrecreation.com/#/online/azice/calendar",
-      "source": "azicegilbert"
-    },
-    {
       "id": "icedenchandler-af1a6e311262",
       "title": "Adult Stick Time",
       "type": "Stick Time",
@@ -163,6 +31,39 @@
       "age": "Adult",
       "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
       "source": "icedenchandler"
+    },
+    {
+      "id": "azicepeoria-d72f78190a0d",
+      "title": "Stick Time",
+      "type": "Stick Time",
+      "rink": "AZ Ice Peoria",
+      "start": "2026-12-25T18:00:00-07:00",
+      "end": "2026-12-25T19:15:00-07:00",
+      "age": "All",
+      "url": "https://azicepeoria.com/all-events/hockey-events/",
+      "source": "azicepeoria"
+    },
+    {
+      "id": "azicegilbert-1f88c24de611",
+      "title": "Stick Time",
+      "type": "Stick Time",
+      "rink": "AZ Ice Gilbert",
+      "start": "2026-12-25T18:45:00-07:00",
+      "end": "2026-12-25T20:00:00-07:00",
+      "age": "All",
+      "url": "https://member.daysmartrecreation.com/#/online/azice/calendar",
+      "source": "azicegilbert"
+    },
+    {
+      "id": "azicepeoria-0804db5e8e30",
+      "title": "Adult Pick Up Hockey",
+      "type": "Open Hockey",
+      "rink": "AZ Ice Peoria",
+      "start": "2026-12-25T19:30:00-07:00",
+      "end": "2026-12-25T21:00:00-07:00",
+      "age": "Adult",
+      "url": "https://azicepeoria.com/all-events/hockey-events/",
+      "source": "azicepeoria"
     },
     {
       "id": "icedenchandler-98bdc3c31f03",
@@ -260,7 +161,7 @@
       "start": "2026-12-27T09:00:00-07:00",
       "end": "2026-12-27T11:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-23",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-24",
       "source": "mullett"
     },
     {
@@ -271,7 +172,7 @@
       "start": "2026-12-27T13:00:00-07:00",
       "end": "2026-12-27T15:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-23",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-24",
       "source": "mullett"
     },
     {
@@ -337,7 +238,7 @@
       "start": "2026-12-27T17:30:00-07:00",
       "end": "2026-12-27T19:00:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-23",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-24",
       "source": "mullett"
     },
     {
@@ -381,7 +282,7 @@
       "start": "2026-12-28T09:00:00-07:00",
       "end": "2026-12-28T11:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-23",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-24",
       "source": "mullett"
     },
     {
@@ -403,7 +304,7 @@
       "start": "2026-12-28T13:00:00-07:00",
       "end": "2026-12-28T15:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-23",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-24",
       "source": "mullett"
     },
     {
@@ -458,7 +359,7 @@
       "start": "2026-12-29T09:00:00-07:00",
       "end": "2026-12-29T11:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-23",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-24",
       "source": "mullett"
     },
     {
@@ -502,7 +403,7 @@
       "start": "2026-12-29T13:00:00-07:00",
       "end": "2026-12-29T15:00:00-07:00",
       "age": "All",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-23",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-24",
       "source": "mullett"
     },
     {
@@ -601,7 +502,7 @@
       "start": "2026-12-29T18:30:00-07:00",
       "end": "2026-12-29T20:00:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2026-12-23",
+      "url": "https://mullett.sportified.net/schedule?date=2026-12-24",
       "source": "mullett"
     },
     {
@@ -1052,7 +953,7 @@
       "start": "2027-01-08T12:30:00-07:00",
       "end": "2027-01-08T14:00:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2027-01-06",
+      "url": "https://mullett.sportified.net/schedule?date=2027-01-07",
       "source": "mullett"
     },
     {
@@ -1338,7 +1239,7 @@
       "start": "2027-01-22T12:00:00-07:00",
       "end": "2027-01-22T13:30:00-07:00",
       "age": "Adult",
-      "url": "https://mullett.sportified.net/schedule?date=2027-01-20",
+      "url": "https://mullett.sportified.net/schedule?date=2027-01-21",
       "source": "mullett"
     },
     {
@@ -1450,6 +1351,28 @@
       "age": "Adult",
       "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
       "source": "icedenchandler"
+    },
+    {
+      "id": "icedenchandler-2f60857bf2fc",
+      "title": "Adult Open Hockey",
+      "type": "Open Hockey",
+      "rink": "Ice Den Chandler",
+      "start": "2027-01-29T14:15:00-07:00",
+      "end": "2027-01-29T15:45:00-07:00",
+      "age": "Adult",
+      "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
+      "source": "icedenchandler"
+    },
+    {
+      "id": "icedenscottsdale-47b7a7a4188a",
+      "title": "Adult Open Hockey",
+      "type": "Open Hockey",
+      "rink": "Ice Den Scottsdale",
+      "start": "2027-01-29T15:00:00-07:00",
+      "end": "2027-01-29T16:30:00-07:00",
+      "age": "Adult",
+      "url": "https://www.icedenscottsdale.com/page/show/2662960-calendar",
+      "source": "icedenscottsdale"
     }
   ]
 }
