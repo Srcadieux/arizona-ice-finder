@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T05:43:02.890530-07:00",
+  "updated": "2026-12-29T15:15:14.147330-07:00",
   "mode": "live-partial",
   "source_summary": {
     "live_auto": [
@@ -197,17 +197,6 @@
       "age": "All",
       "url": "https://azicepeoria.com/all-events/hockey-events/",
       "source": "azicepeoria"
-    },
-    {
-      "id": "flagstaff-b77d4dbbe36d",
-      "title": "Adult Open Hockey",
-      "type": "Open Hockey",
-      "rink": "Jay Lively Activity Center",
-      "start": "2026-12-29T12:00:00-07:00",
-      "end": "2026-12-29T14:00:00-07:00",
-      "age": "Adult",
-      "url": "https://www.flagstaff.az.gov/DocumentCenter/View/92321",
-      "source": "flagstaff"
     },
     {
       "id": "icedenchandler-20b240727400",
@@ -1187,6 +1176,17 @@
       "age": "Adult",
       "url": "https://www.icedenchandler.com/page/show/2803608-calendar",
       "source": "icedenchandler"
+    },
+    {
+      "id": "mullett-49cb98ff9ff8",
+      "title": "All Ages Hockey Stick Time",
+      "type": "Stick Time",
+      "rink": "Mullett Arena / Mountain America Community Iceplex",
+      "start": "2027-01-26T15:30:00-07:00",
+      "end": "2027-01-26T17:00:00-07:00",
+      "age": "All",
+      "url": "https://mullett.sportified.net/schedule?date=2027-01-25",
+      "source": "mullett"
     },
     {
       "id": "icedenscottsdale-174299101d99",
